@@ -1,0 +1,546 @@
+{
+  "restaurant": {
+    "id": 6,
+    "name": "Anurag Restaurant",
+    "slug": "anurag-restaurant",
+    "code": "AR",
+    "tagline": "The Best Quality",
+    "contact_phone": "+919721191983",
+    "contact_email": "",
+    "whatsapp_number": "+919721191983",
+    "address": "Roadways Lalganj, Azamgarh",
+    "google_map_link": "https://maps.app.goo.gl/MHrnTmHEpjd8onq46",
+    "google_map_embed_link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d261.92561945921057!2d82.99769605289556!3d25.799523121992564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3991c9c732f32497%3A0xd8c2f36d056d6c3d!2sANURAG%20RESTAURANT!5e1!3m2!1sen!2sin!4v1788013453329!5m2!1sen!2sin",
+    "food_type": "VEG",
+    "logo_url": "./images/anurag-restaurnat.webp",
+    "favicon_url": "./images/favicon.ico",
+    "proprietor_name": "Lakshmi Modanwal",
+    "proprietor_photo_url": null,
+    "cover_image_url": "./images/Gemini_Generated_Image_i3v8lli3v8lli3v8.webp",
+    "cover_images": [
+      {
+        "id": 15,
+        "image_url": "./images/Gemini_Generated_Image_i3v8lli3v8lli3v8_1.webp",
+        "title": null,
+        "description": "",
+        "sequence_number": 0
+      },
+      {
+        "id": 16,
+        "image_url": "./images/ChatGPT_Image_Aug_30_2026_01_06_49_AM.webp",
+        "title": null,
+        "description": "",
+        "sequence_number": 1
+      },
+      {
+        "id": 17,
+        "image_url": "./images/Gemini_Generated_Image_riq2z1riq2z1riq2.webp",
+        "title": null,
+        "description": "",
+        "sequence_number": 2
+      }
+    ],
+    "timezone": "Asia/Kolkata",
+    "business_hours": {},
+    "social_links": {},
+    "dump_assets": true,
+    "telegram_notification": true,
+    "table_service": true
+  },
+  "theme": {
+    "name": "VIBRANT",
+    "settings": {
+      "mode": "light",
+      "accent": "#f43f5e"
+    }
+  },
+  "categories": [
+    {
+      "id": 27,
+      "name": "South Indian",
+      "display_order": 0,
+      "items": [
+        {
+          "id": 88,
+          "name": "Idli",
+          "description": "",
+          "price": "30.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_43_28_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Special"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 48,
+          "name": "Masala Dosa",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_38_56_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "dosa"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 87,
+          "name": "Onion Dosa",
+          "description": "",
+          "price": "40.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_41_47_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "dosa"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 86,
+          "name": "Paneer Dosa",
+          "description": "",
+          "price": "120.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_40_19_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "dosa",
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 47,
+          "name": "Paper Dosa",
+          "description": "",
+          "price": "30.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_37_08_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "dosa"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Chinese",
+      "display_order": 1,
+      "items": [
+        {
+          "id": 95,
+          "name": "Chaumeen (Full)",
+          "description": "",
+          "price": "60.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_16_21_PM.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 94,
+          "name": "Chaumeen (Half)",
+          "description": "",
+          "price": "30.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_16_21_PM_BFuWa8L.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 90,
+          "name": "Manchurian Gravy",
+          "description": "",
+          "price": "120.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_00_19_PM_Q6YSSSD.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 100,
+          "name": "Manchurian Rice (Full)",
+          "description": "",
+          "price": "140.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_23_04_PM_u772stx.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 101,
+          "name": "Manchurian Rice (Half)",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_23_04_PM.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 97,
+          "name": "Paneer Chaumeen (Full)",
+          "description": "",
+          "price": "140.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_18_19_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 96,
+          "name": "Paneer Chaumeen (Half)",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_18_19_PM_VDqjhpF.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 91,
+          "name": "Paneer Chili Dry",
+          "description": "",
+          "price": "120.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_05_56_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 89,
+          "name": "Paneer Chilli Gravy",
+          "description": "",
+          "price": "120.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_08_53_57_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 92,
+          "name": "Paneer Manchurian Gravy",
+          "description": "",
+          "price": "120.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_13_51_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 98,
+          "name": "Paneer Rice (Full)",
+          "description": "",
+          "price": "140.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_20_33_PM_HF7foum.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 99,
+          "name": "Paneer Rice (Half)",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_20_33_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Fast Food",
+      "display_order": 2,
+      "items": [
+        {
+          "id": 105,
+          "name": "Cheese Burger",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_34_02_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Burger"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 110,
+          "name": "Cheese Sandwich",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_18_01_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Sandwich"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 117,
+          "name": "Combo Pizza",
+          "description": "",
+          "price": "250.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_30_00_PM_QSBMSx3.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 114,
+          "name": "Corn Pizza",
+          "description": "",
+          "price": "150.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_24_49_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Corn",
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 111,
+          "name": "Corn Sandwich",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_19_29_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Corn",
+            "Sandwich"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 108,
+          "name": "Double Burger",
+          "description": "",
+          "price": "70.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_15_33_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Burger"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 103,
+          "name": "Fried Momos",
+          "description": "",
+          "price": "40.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_28_03_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "1 plate",
+            "Momos"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 102,
+          "name": "Momos",
+          "description": "",
+          "price": "30.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_27_02_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "1 plate",
+            "Momos"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 106,
+          "name": "Paneer Burger",
+          "description": "",
+          "price": "80.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_10_47_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer",
+            "Burger"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 115,
+          "name": "Paneer Cheese Blend Pizza",
+          "description": "",
+          "price": "200.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_25_55_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer",
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 107,
+          "name": "Paneer Cheese Burger",
+          "description": "",
+          "price": "90.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_14_00_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer",
+            "Burger"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 112,
+          "name": "Paneer Sandwich",
+          "description": "",
+          "price": "80.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_21_10_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer",
+            "Sandwich"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 104,
+          "name": "Veg Burger",
+          "description": "",
+          "price": "50.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_09_29_51_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Burger"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 116,
+          "name": "Veg Corn Pizza",
+          "description": "",
+          "price": "200.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_27_58_PM_.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Corn",
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 118,
+          "name": "Veg Paneer Mix Pizza",
+          "description": "",
+          "price": "200.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_31_36_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Paneer",
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 113,
+          "name": "Veg Pizza",
+          "description": "",
+          "price": "150.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_23_33_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Pizza"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 109,
+          "name": "Veg Sandwich",
+          "description": "",
+          "price": "50.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_17_35_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Sandwich"
+          ],
+          "is_available": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Regular bhojan",
+      "display_order": 3,
+      "items": [
+        {
+          "id": 120,
+          "name": "Dal Fry",
+          "description": "",
+          "price": "60.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_56_15_PM.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 119,
+          "name": "General Thali",
+          "description": "",
+          "price": "90.00",
+          "image_url": "./images/ChatGPT_Image_Aug_29_2026_11_54_44_PM.webp",
+          "food_type": "VEG",
+          "tags": [
+            "Roti",
+            "Sabji",
+            "Dal",
+            "Rice"
+          ],
+          "is_available": true
+        },
+        {
+          "id": 122,
+          "name": "Roti",
+          "description": "",
+          "price": "7.00",
+          "image_url": "./images/ChatGPT_Image_Aug_30_2026_01_01_53_AM.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        },
+        {
+          "id": 121,
+          "name": "Sadi Dal",
+          "description": "",
+          "price": "40.00",
+          "image_url": "./images/ChatGPT_Image_Aug_30_2026_01_00_49_AM.webp",
+          "food_type": "VEG",
+          "tags": [],
+          "is_available": true
+        }
+      ]
+    }
+  ],
+  "gallery": [],
+  "offers": [],
+  "auth_token": "20b90171c4614862e1e58bdd4e902969e6b83d2f",
+  "api_base_url": "https://dinelab.satyamseth.com",
+  "template_version": "v0.1.10"
+}
